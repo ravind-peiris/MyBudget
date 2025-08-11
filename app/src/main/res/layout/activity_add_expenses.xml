@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E6FAF6">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#00BFA5"
+        android:orientation="horizontal"
+        android:paddingTop="24dp"
+        android:paddingBottom="16dp"
+        android:gravity="center_vertical">
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="23dp"
+            android:layout_height="20dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/back5"
+            android:tint="#222" />
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Add Expenses"
+            android:layout_marginTop="12dp"
+            android:textColor="#222"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Form -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#E6FAF6">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Date -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Date" android:textColor="#222" android:textStyle="bold" android:textSize="15sp" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/rounded_edittext_bg"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+                <EditText
+                    android:id="@+id/etDate"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:hint="April 30 ,2024"
+                    android:padding="12dp"
+                    android:textColor="#222"
+                    android:textColorHint="#A5A5A5"
+                    android:focusable="false" />
+                <ImageView
+                    android:id="@+id/calendarIcon"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_calendar"
+                    android:layout_marginEnd="12dp"
+                    android:tint="#00BFA5" />
+            </LinearLayout>
+
+            <!-- Category -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Category" android:textColor="#222" android:textStyle="bold" android:textSize="15sp" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/rounded_edittext_bg"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+                <Spinner
+                    android:id="@+id/spinnerCategory"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:padding="12dp"
+                    android:spinnerMode="dropdown" />
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_wallet"
+                    android:layout_marginEnd="12dp"
+                    android:tint="#00BFA5" />
+            </LinearLayout>
+
+            <!-- Amount -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Amount" android:textColor="#222" android:textStyle="bold" android:textSize="15sp" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/rounded_edittext_bg"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+                <TextView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:text="$"
+                    android:textColor="#00BFA5"
+                    android:textSize="18sp"
+                    android:layout_marginStart="12dp"
+                    android:gravity="center" />
+                <EditText
+                    android:id="@+id/etAmount"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:hint="26,00"
+                    android:padding="12dp"
+                    android:textColor="#222"
+                    android:textColorHint="#A5A5A5"
+                    android:inputType="numberDecimal" />
+            </LinearLayout>
+
+            <!-- Expense Title -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Expense Title" android:textColor="#222" android:textStyle="bold" android:textSize="15sp" />
+            <EditText
+                android:id="@+id/etExpenseTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rounded_edittext_bg"
+                android:hint="Dinner"
+                android:padding="12dp"
+                android:textColor="#222"
+                android:textColorHint="#A5A5A5"
+                android:layout_marginBottom="12dp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Enter Message" android:textColor="#222" android:textStyle="bold" android:textSize="15sp" />
+            <!-- Message -->
+            <EditText
+                android:id="@+id/etMessage"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:background="@drawable/rounded_edittext_bg"
+                android:hint="Enter Message"
+                android:padding="12dp"
+                android:textColor="#00BFA5"
+                android:textColorHint="#00BFA5"
+                android:gravity="top|start"
+                android:layout_marginBottom="18dp" />
+
+            <!-- Save Button -->
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="save"
+                android:backgroundTint="#00BFA5"
+                android:textColor="#fff"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/rounded_button_bg"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:elevation="2dp" />
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

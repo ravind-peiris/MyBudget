@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyBudget" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <item name="colorButtonNormal">#00BFA5</item>
+        <item name="colorPrimary">#00BFA5</item>
+        <item name="colorPrimaryContainer">#00BFA5</item>
+        <item name="colorSecondary">#00BFA5</item>
+        <item name="colorSecondaryContainer">#00BFA5</item>
+        <item name="android:colorAccent">#00BFA5</item>
+        <item name="android:buttonStyle">@style/CustomButton</item>
+    </style>
+    
+    <style name="CustomButton" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">#00BFA5</item>
+        <item name="backgroundTint">#00BFA5</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+</resources>

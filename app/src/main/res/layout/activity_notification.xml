@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E6FAF6">
+
+    <!-- Top Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:background="#00BFA5"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="35dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="16dp"
+            android:padding="8dp"
+            android:src="@drawable/back5"
+            android:tint="#222"
+            android:background="@android:color/transparent" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Notification"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#222"
+            android:gravity="center" />
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="16dp"
+            android:padding="8dp"
+            android:src="@drawable/notification"
+            android:tint="#222"
+            android:background="@android:color/transparent" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Today Section -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Today" android:textStyle="bold" android:textColor="#222" android:layout_marginTop="8dp"/>
+
+            <!-- Dynamic Notification List -->
+            <LinearLayout
+                android:id="@+id/notificationContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="16dp"
+                android:paddingBottom="16dp"/>
+
+            <!-- Yesterday Section -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Yesterday" android:textStyle="bold" android:textColor="#222" android:layout_marginTop="20dp"/>
+            <include layout="@layout/item_notification_transaction" />
+            <include layout="@layout/item_notification_reminder" />
+            <include layout="@layout/item_notification_update" />
+
+
+            <!-- This Weekend Section -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="This Weekend" android:textStyle="bold" android:textColor="#222" android:layout_marginTop="20dp"/>
+            <include layout="@layout/item_notification_expense" />
+            <include layout="@layout/item_notification_transaction2" />
+            <include layout="@layout/item_notification_reminder" />
+
+
+            <!-- Older Section -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Older" android:textStyle="bold" android:textColor="#222" android:layout_marginTop="20dp"/>
+            <include layout="@layout/item_notification_transaction2" />
+            <include layout="@layout/item_notification_expense" />
+
+
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
